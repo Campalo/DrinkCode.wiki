@@ -1,7 +1,7 @@
 ## Steps
 ### install angular cli
 - `$npm i -g @angular/cli`
-### - create Angular app
+### create Angular app
 - `$ng new [app name]`
 - `$cd [app name]`
 ### connect to remote
@@ -25,8 +25,8 @@
   - `npm i -g firebase-tools`
   - copy paste firebase SDK snippet in `src/environments.ts` & `environments.prod.ts`
 ### add firebase in app
-in `app.module.ts`
-```
+- in `app.module.ts`
+  ```
 import { AngularFireModule } from '@angular/fire'
 import { AngularFirestoreModule } from '@angular/fire/firestore';
 import { AngularFireStorageModule } from '@angular/fire/storage';
@@ -40,7 +40,7 @@ import { environment } from '../environments/environment'
      AngularFireStorageModule,
      AngularFireAuthModule
 ]}
-```
+  ```
 ### install capacitor
 - `npm install --save @capacitor/core @capacitor/cli`
 - `npx cap init`
