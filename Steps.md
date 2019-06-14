@@ -7,3 +7,5 @@
 ### connect to remote
 `$git remote add [remote address]`
 `$git push origin master`
+### add material ui
+`$git `
