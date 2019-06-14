@@ -1,24 +1,24 @@
 ## Steps
 ### install angular cli
-`$npm i -g @angular/cli`
+- `$npm i -g @angular/cli`
 ### - create Angular app
-`$ng new [app name]`
-`$cd [app name]`
+- `$ng new [app name]`
+- `$cd [app name]`
 ### connect to remote
-`$git remote add [remote address]`
-`$git push origin master`
-### - add material ui
+- `$git remote add [remote address]`
+- `$git push origin master`
+### add material ui
 `$git add @angular/material`
   - choose color
   - Set up HammerJS for gesture recognition > Y
   - Set up browser animations for Angular Material? > Y
 ### add new project in firebase console
-* Database
-* Authentication
+- Database
+- Authentication
   - select method and save
-* Storage
+- Storage
 ### install firebase
-`ng add @angular/fire`
+- `ng add @angular/fire`
   - connect to google account
   - paste authorization code in terminal
   - add firebase to your web app
@@ -46,13 +46,12 @@ import { environment } from '../environments/environment'
 - `npx cap init`
   - App name
   - App paakage ID > com.drink.code
-in `capacitor.config.json`
-```
-{
-  "appName" : "[appName]" (name from angular.json),
-  "webDir" : "dist/[appName]"
-}
-```
-
-- `npx cap add android`
+- in `capacitor.config.json`
+  ```
+  {
+    "appName" : "[appName]" (name from angular.json),
+    "webDir" : "dist/[appName]"
+  }
+  ```
 - `ng build --prod`
+- `npx cap add android`
