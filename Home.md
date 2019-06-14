@@ -41,4 +41,5 @@ import { environment } from '../environments/environment'
      AngularFireAuthModule
 ]}
 ```
-### install capacitor 
+### install capacitor
+`npm install --save @capacitor/core @capacitor/cli`
