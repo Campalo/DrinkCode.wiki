@@ -41,4 +41,4 @@ import { environment } from '../environments/environment'
      AngularFireAuthModule
 ]}
 ```
-### 
+### install capacitor 
