@@ -26,10 +26,11 @@
   - copy paste firebase SDK snippet in `src/environments.ts` & `environments.prod.ts`
 ### add firebase in app
 in `app.module.ts`
-```import { AngularFireModule } from '@angular/fire'
-import { AngularFireStore } from '@angular/fire'
-import { AngularFireStorage } from '@angular/fire'
-import { AngularFireAuthentication } from '@angular/fire'
+```
+import { AngularFireModule } from '@angular/fire'
+import { AngularFirestoreModule } from '@angular/fire/firestore';
+import { AngularFireStorageModule } from '@angular/fire/storage';
+import { AngularFireAuthModule } from '@angular/fire/auth';
 import { environment } from '../environments/environment'
 
 @ngModule({ imports: [ AngularFireModule.initializeApp(environment.firebase)]}
