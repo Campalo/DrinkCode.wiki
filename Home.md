@@ -47,9 +47,12 @@ import { environment } from '../environments/environment'
   - App name
   - App paakage ID > com.drink.code
 in `capacitor.config.json`
-  ```{
+```
+{
   "appName" : "[appName]" (name from angular.json),
   "webDir" : "dist/[appName]"
-}```
+}
+```
 
 `npx cap add android`
+`ng build --prod`
