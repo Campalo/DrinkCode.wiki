@@ -19,3 +19,8 @@
 * Storage
 ### install firebase
 `ng add @angular/fire`
+  - connect to google account
+  - paste authorization code
+  - add firebase to your web app
+  - `npm i -g firebase-tools`
+  - src/environments.ts & environments.prod.ts
