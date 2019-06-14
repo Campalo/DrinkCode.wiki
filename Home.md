@@ -55,3 +55,4 @@ import { environment } from '../environments/environment'
   ```
 - `ng build --prod`
 - `npx cap add android`
+- `ng run [app name]:deploy`
