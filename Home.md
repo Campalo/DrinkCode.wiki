@@ -20,7 +20,12 @@
 ### install firebase
 `ng add @angular/fire`
   - connect to google account
-  - paste authorization code
+  - paste authorization code in terminal
   - add firebase to your web app
   - `npm i -g firebase-tools`
   - copy paste firebase SDK snippet in `src/environments.ts` & `environments.prod.ts`
+### add firebase in app
+in `app.module.ts`
+  - `import { AngularFireModule } from '@angular/fire'`
+  - `import { environment } from '../environments/environment'`
+  - `@ngModule({ imports: [ AngularFireModule.initializeApp(environment.firebase)]})`
