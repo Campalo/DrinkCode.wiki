@@ -6,3 +6,4 @@
 `$cd [app name]`
 ### connect to remote
 `$git remote add [remote address]`
+`$git push origin master`
