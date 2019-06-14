@@ -23,4 +23,4 @@
   - paste authorization code
   - add firebase to your web app
   - `npm i -g firebase-tools`
-  - src/environments.ts & environments.prod.ts
+  - copy paste firebase SDK snippet in `src/environments.ts` & `environments.prod.ts`
