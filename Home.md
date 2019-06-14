@@ -12,8 +12,8 @@
   - choose color
   - Set up HammerJS for gesture recognition > Y
   - Set up browser animations for Angular Material? > Y
-### firebase
-#### - add new project in firebase console
+### - add new project in firebase console
 * Database
 * Authentication
+  - select method and save
 * Storage
