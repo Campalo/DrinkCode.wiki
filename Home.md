@@ -1,4 +1,4 @@
-## Steps
+## Steps for setup
 ### install angular cli
 - `$npm i -g @angular/cli`
 ### create Angular app
@@ -56,4 +56,3 @@ import { environment } from '../environments/environment'
 - `ng build --prod`
 - `npx cap add android`
 - `firebase deploy --project [projectID(=drink-code)]`
-- `ng run [app name]:deploy`
