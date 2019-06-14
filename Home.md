@@ -1,16 +1,19 @@
 ## Steps
-### install angular cli
+### - install angular cli
 `$npm i -g @angular/cli`
-### create Angular app
+### - create Angular app
 `$ng new [app name]`
 `$cd [app name]`
-### connect to remote
+### - connect to remote
 `$git remote add [remote address]`
 `$git push origin master`
-### add material ui
+### - add material ui
 `$git add @angular/material`
-- choose color
-- Set up HammerJS for gesture recognition > Y
-- Set up browser animations for Angular Material? > Y
-### connect to firebase
-#### add new project in firebase console
+  - choose color
+  - Set up HammerJS for gesture recognition > Y
+  - Set up browser animations for Angular Material? > Y
+### firebase
+#### - add new project in firebase console
+* Database
+* Authentication
+* Storage
