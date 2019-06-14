@@ -27,5 +27,9 @@
 ### add firebase in app
 in `app.module.ts`
   - `import { AngularFireModule } from '@angular/fire'`
+  - `import { AngularFireStore } from '@angular/fire'`
+  - `import { AngularFireStorage } from '@angular/fire'`
+  - `import { AngularFireAuthentication } from '@angular/fire'`
   - `import { environment } from '../environments/environment'`
   - `@ngModule({ imports: [ AngularFireModule.initializeApp(environment.firebase)]})`
+### 
