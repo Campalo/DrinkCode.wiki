@@ -17,3 +17,5 @@
 * Authentication
   - select method and save
 * Storage
+### install firebase
+`ng add @angular/fire`
