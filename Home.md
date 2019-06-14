@@ -8,4 +8,5 @@
 `$git remote add [remote address]`
 `$git push origin master`
 ### add material ui
-`$git `
+`$git add @angular/material`
+choose color
