@@ -9,4 +9,5 @@
 `$git push origin master`
 ### add material ui
 `$git add @angular/material`
-choose color
+- choose color
+- Set up HammerJS for gesture recognition > Y
