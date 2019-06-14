@@ -11,3 +11,4 @@
 `$git add @angular/material`
 - choose color
 - Set up HammerJS for gesture recognition > Y
+- Set up browser animations for Angular Material? > Y
