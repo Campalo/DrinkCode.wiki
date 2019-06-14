@@ -42,8 +42,8 @@ import { environment } from '../environments/environment'
 ]}
 ```
 ### install capacitor
-`npm install --save @capacitor/core @capacitor/cli`
-`npx cap init`
+- `npm install --save @capacitor/core @capacitor/cli`
+- `npx cap init`
   - App name
   - App paakage ID > com.drink.code
 in `capacitor.config.json`
@@ -54,5 +54,5 @@ in `capacitor.config.json`
 }
 ```
 
-`npx cap add android`
-`ng build --prod`
+- `npx cap add android`
+- `ng build --prod`
