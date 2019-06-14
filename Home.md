@@ -50,9 +50,10 @@ import { environment } from '../environments/environment'
   ```
   {
     "appName" : "[appName]" (name from angular.json),
-    "webDir" : "dist/[appName]"
+    "webDir" : "dist/[appName(=hackathon-wwf)]"
   }
   ```
 - `ng build --prod`
 - `npx cap add android`
+- `firebase deploy --project [projectID(=drink-code)]`
 - `ng run [app name]:deploy`
