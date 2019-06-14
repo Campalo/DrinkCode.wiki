@@ -13,3 +13,4 @@
 - Set up HammerJS for gesture recognition > Y
 - Set up browser animations for Angular Material? > Y
 ### connect to firebase
+#### add new project in firebase console
