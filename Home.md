@@ -63,11 +63,14 @@ import { environment } from '../environments/environment'
 - `*` : camelCase
 
 ## git workflow
+in `feature/..`
 ```
-git checkout develop
 git fetch origin develop
 git rebase origin/develop
-
-git checkout feature/$%^
-git rebase develop
+```
+after PR merged
+in `develop`
+```
+git fetch origin develop
+git rebase origin/develop
 ```
