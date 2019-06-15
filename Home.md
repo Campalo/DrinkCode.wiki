@@ -63,5 +63,5 @@ import { environment } from '../environments/environment'
 - `*` : camelCase
 
 ## git workflow
-- `git fetch`
-- `git rebase` for keeping order by PR
+- `git fetch origin develop`
+- `git rebase origin/develop` for keeping order by PR
