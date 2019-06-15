@@ -61,3 +61,7 @@ import { environment } from '../environments/environment'
 - files / selector : rebab-case
 - classes / interfaces : PascalCase
 - `*` : camelCase
+
+## git workflow
+- `git fetch`
+- `git rebase` for keeping order by PR
