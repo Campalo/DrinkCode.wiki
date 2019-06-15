@@ -56,3 +56,8 @@ import { environment } from '../environments/environment'
 - `ng build --prod`
 - `npx cap add android`
 - `firebase deploy --project [projectID(=drink-code)]`
+
+## Angular Convention
+- files / selector : rebab-case
+- classes / interfaces : PascalCase
+- * : camelCase
