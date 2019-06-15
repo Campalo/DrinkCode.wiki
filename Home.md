@@ -63,5 +63,11 @@ import { environment } from '../environments/environment'
 - `*` : camelCase
 
 ## git workflow
-- `git fetch origin develop`
-- `git rebase origin/develop` for keeping order by PR
+```
+git checkout develop
+git fetch origin develop
+git rebase origin/develop // rebase for keeping order by PR
+
+git checkout feature/$%^
+git rebase develop
+```
