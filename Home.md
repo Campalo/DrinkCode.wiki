@@ -78,3 +78,8 @@ after solving conflicts
 ```
 git rebase --continue
 ```
+## testing on android phone
+```
+ng build --prod
+npm sync
+```
