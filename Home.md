@@ -57,7 +57,7 @@ import { environment } from '../environments/environment'
 - `npx cap add android`
 - `firebase deploy --project [projectID(=drink-code)]`
 
-## Angular Convention
+## [Angular Naming Convention](https://angular.io/guide/styleguide#naming)
 - files / selector : rebab-case
 - classes / interfaces : PascalCase
 - `*` : camelCase
