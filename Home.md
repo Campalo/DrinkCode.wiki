@@ -66,7 +66,7 @@ import { environment } from '../environments/environment'
 ```
 git checkout develop
 git fetch origin develop
-git rebase origin/develop // rebase for keeping order by PR
+git rebase origin/develop
 
 git checkout feature/$%^
 git rebase develop
