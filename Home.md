@@ -74,3 +74,5 @@ in `develop`
 git fetch origin develop
 git rebase origin/develop
 ```
+after solving conflicts
+`git rebase --continue`
