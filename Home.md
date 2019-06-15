@@ -60,4 +60,4 @@ import { environment } from '../environments/environment'
 ## Angular Convention
 - files / selector : rebab-case
 - classes / interfaces : PascalCase
-- * : camelCase
+- `*` : camelCase
