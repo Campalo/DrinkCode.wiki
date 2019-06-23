@@ -7,8 +7,9 @@
 ### connect to remote
 - `$git remote add [remote address]`
 - `$git push origin master`
-### add material ui
-`$git add @angular/material`
+### [add material ui](https://material.angular.io/guide/getting-started)
+- `npm install --save @angular/material @angular/cdk @angular/animations`
+- `$ng add @angular/material`
   - choose color
   - Set up HammerJS for gesture recognition > Y
   - Set up browser animations for Angular Material? > Y
